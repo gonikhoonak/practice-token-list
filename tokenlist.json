@@ -1,0 +1,19 @@
+{
+  "name": "Practice Token List",
+  "timestamp": "2026-01-22T00:00:00+00:00",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0x63E252e7133008da5f855426beE9A2CE19b83747",
+      "name": "SUI Practice Token",
+      "symbol": "SUI",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/gonikhoonak/practice-token-list/main/logo.png"
+    }
+  ]
+}
